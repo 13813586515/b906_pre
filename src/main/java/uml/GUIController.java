@@ -1,7 +1,7 @@
 package uml;
 
 import javafx.embed.swing.SwingFXUtils;
-import javafx.scene.Group;
+import javafx.scene.layout.StackPane;
 import javafx.scene.Scene;
 import javafx.scene.SnapshotParameters;
 import javafx.scene.image.WritableImage;
@@ -56,7 +56,7 @@ public class GUIController {
      * @param file the given file to be saved
      * @param root the super root
      */
-    public void saveImageAction(File file, Stage stage, Group root, double width, double height) {
+    public void saveImageAction(File file, Stage stage, StackPane root, double width, double height) {
         try {
             WritableImage writableImage = new WritableImage((int) width, (int) height);
             root.snapshot(null, writableImage);
