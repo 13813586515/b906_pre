@@ -6,7 +6,7 @@ import javafx.beans.binding.DoubleBinding;
 import javafx.beans.value.ObservableNumberValue;
 import javafx.collections.ObservableList;
 import javafx.geometry.Insets;
-import javafx.scene.Group;
+import javafx.scene.layout.StackPane;
 import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -45,7 +45,7 @@ public class GUIView extends Application {
     // create the menu bar
     private MenuBar menuBar = new MenuBar();
     // initialize the root
-    private Group superRoot = new Group();
+    private StackPane superRoot = new StackPane();
     // diagram width and height for window
     private double diagram_width = 950;
     private double diagram_height = 640;
@@ -120,7 +120,7 @@ public class GUIView extends Application {
         });
     }
 
-    public Group getSuperRoot() {
+    public StackPane getSuperRoot() {
         return superRoot;
     }
 
@@ -344,7 +344,7 @@ public class GUIView extends Application {
     private void addClassWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box
         Label label = new Label("Class name: ");
@@ -367,7 +367,7 @@ public class GUIView extends Application {
         pane.add(add, 0, 1);
         pane.add(cancel, 1, 1);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Add Class", 120, 300);
+        finalizeWindow(stage, root, pane, "Add Class");
     }
 
     /**
@@ -376,7 +376,7 @@ public class GUIView extends Application {
     private void addFieldWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label classNameText = new Label("Class name: ");
@@ -413,7 +413,7 @@ public class GUIView extends Application {
         pane.add(add, 0, 3);
         pane.add(cancel, 1, 3);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Add Field", 190, 300);
+        finalizeWindow(stage, root, pane, "Add Field");
     }
 
     /**
@@ -422,7 +422,7 @@ public class GUIView extends Application {
     private void addMethodWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label classNameText = new Label("Class name: ");
@@ -459,7 +459,7 @@ public class GUIView extends Application {
         pane.add(add, 0, 3);
         pane.add(cancel, 1, 3);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Add Method", 190, 300);
+        finalizeWindow(stage, root, pane, "Add Method");
     }
 
     /**
@@ -468,7 +468,7 @@ public class GUIView extends Application {
     private void addRelWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the source class name
         Label srcNameText = new Label("Source: ");
@@ -506,7 +506,7 @@ public class GUIView extends Application {
         pane.add(add, 0, 3);
         pane.add(cancel, 1, 3);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Add Relationship", 190, 300);
+        finalizeWindow(stage, root, pane, "Add Relationship");
     }
 
     /**
@@ -515,7 +515,7 @@ public class GUIView extends Application {
     private void addParameterWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label classNameText = new Label("Class name: ");
@@ -561,13 +561,13 @@ public class GUIView extends Application {
         pane.add(add, 0, 4);
         pane.add(cancel, 1, 4);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Add Parameter(s)", 225, 300);
+        finalizeWindow(stage, root, pane, "Add Parameter(s)");
     }
 
     private void addParameterWindowLoop () {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label continueText = new Label("Add Another Parameter?");
@@ -586,7 +586,7 @@ public class GUIView extends Application {
         pane.add(yes, 0, 1);
         pane.add(no, 1, 1);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Continue?", 110, 220);
+        finalizeWindow(stage, root, pane, "Continue?");
     }
 
     /**
@@ -595,7 +595,7 @@ public class GUIView extends Application {
     private void deleteClassWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box
         Label label = new Label("Class name: ");
@@ -618,7 +618,7 @@ public class GUIView extends Application {
         pane.add(delete, 0, 1);
         pane.add(cancel, 1, 1);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Delete Class", 120, 300);
+        finalizeWindow(stage, root, pane, "Delete Class");
     }
 
     /**
@@ -627,7 +627,7 @@ public class GUIView extends Application {
     private void deleteFieldWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label classNameText = new Label("Class name: ");
@@ -657,7 +657,7 @@ public class GUIView extends Application {
         pane.add(delete, 0, 2);
         pane.add(cancel, 1, 2);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Delete Field", 155, 300);
+        finalizeWindow(stage, root, pane, "Delete Field");
     }
 
     /**
@@ -666,7 +666,7 @@ public class GUIView extends Application {
     private void deleteMethodWindow() {
     // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label classNameText = new Label("Class name: ");
@@ -696,7 +696,7 @@ public class GUIView extends Application {
         pane.add(delete, 0, 2);
         pane.add(cancel, 1, 2);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Delete Method", 155, 300);
+        finalizeWindow(stage, root, pane, "Delete Method");
     }
 
     /**
@@ -705,7 +705,7 @@ public class GUIView extends Application {
     private void deleteParameterWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label classNameText = new Label("Class name: ");
@@ -747,13 +747,13 @@ public class GUIView extends Application {
         pane.add(delete, 0, 3);
         pane.add(cancel, 1, 3);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Delete Parameter(s)", 185, 320);
+        finalizeWindow(stage, root, pane, "Delete Parameter(s)");
     }
 
     private void deleteParameterWindowLoop () {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label continueText = new Label("Delete Another Parameter?");
@@ -772,7 +772,7 @@ public class GUIView extends Application {
         pane.add(yes, 0, 1);
         pane.add(no, 1, 1);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Continue?", 110, 220);
+        finalizeWindow(stage, root, pane, "Continue?");
     }
 
     /**
@@ -781,7 +781,7 @@ public class GUIView extends Application {
     private void deleteRelWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the source class name
         Label srcNameText = new Label("Source: ");
@@ -812,7 +812,7 @@ public class GUIView extends Application {
         pane.add(delete, 0, 3);
         pane.add(cancel, 1, 3);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Delete Relationship", 165, 300);
+        finalizeWindow(stage, root, pane, "Delete Relationship");
     }
 
     /**
@@ -821,7 +821,7 @@ public class GUIView extends Application {
     private void renameClassWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the old class name
         Label classLabel = new Label("Old class name: ");
@@ -851,7 +851,7 @@ public class GUIView extends Application {
         pane.add(rename, 0, 2);
         pane.add(cancel, 1, 2);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Rename Class", 155, 300);
+        finalizeWindow(stage, root, pane, "Rename Class");
     }
 
     /**
@@ -860,7 +860,7 @@ public class GUIView extends Application {
     private void renameFieldWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class with the field
         Label givenClassLabel = new Label("Class name: ");
@@ -904,7 +904,7 @@ public class GUIView extends Application {
         pane.add(rename, 0, 3);
         pane.add(cancel, 1, 3);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Rename Field", 190, 300);
+        finalizeWindow(stage, root, pane, "Rename Field");
     }
 
     /**
@@ -913,7 +913,7 @@ public class GUIView extends Application {
     private void renameMethodWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class with the method
         Label givenClassLabel = new Label("Class name: ");
@@ -951,7 +951,7 @@ public class GUIView extends Application {
         pane.add(rename, 0, 3);
         pane.add(cancel, 1, 3);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Rename Method", 190, 300);
+        finalizeWindow(stage, root, pane, "Rename Method");
     }
 
     /**
@@ -960,7 +960,7 @@ public class GUIView extends Application {
     private void changeParamWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class with the method
         Label givenClassLabel = new Label("Class name: ");
@@ -1013,13 +1013,13 @@ public class GUIView extends Application {
         pane.add(change, 0, 5);
         pane.add(cancel, 1, 5);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Change Parameter(s)", 260, 300);
+        finalizeWindow(stage, root, pane, "Change Parameter(s)");
     }
 
     private void changeParameterWindowLoop () {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the text box for the class
         Label continueText = new Label("Change Another Parameter?");
@@ -1038,7 +1038,7 @@ public class GUIView extends Application {
         pane.add(yes, 0, 1);
         pane.add(no, 1, 1);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Continue?", 110, 220);
+        finalizeWindow(stage, root, pane, "Continue?");
     }
 
     /**
@@ -1047,7 +1047,7 @@ public class GUIView extends Application {
     private void changeRelTypeWindow(){
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the next text box for the source class
         Label srcLabel = new Label("Source: ");
@@ -1092,7 +1092,7 @@ public class GUIView extends Application {
         pane.add(rename, 0, 4);
         pane.add(cancel, 1, 4);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Change Relationship Type", 225, 300);
+        finalizeWindow(stage, root, pane, "Change Relationship Type");
     }
 
     /**
@@ -1101,7 +1101,7 @@ public class GUIView extends Application {
     private void showCommandsWindow() {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a label for the command list
         Text commandList = new Text(this.model.getGUIHelpMenu());
@@ -1113,7 +1113,7 @@ public class GUIView extends Application {
         pane.add(commandList, 0, 0);
         pane.add(cancel, 1, 1);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, "Show Commands", 460, 615);
+        finalizeWindow(stage, root, pane, "Show Commands");
     }
 
     /**
@@ -1125,7 +1125,7 @@ public class GUIView extends Application {
     public void popUpWindow(String title, String text) {
         // initialize the stage and root
         Stage stage = new Stage();
-        Group root = new Group();
+        StackPane root = new StackPane();
         stage.setAlwaysOnTop(true);
         // create a message for the user
         Label message = new Label(text);
@@ -1137,7 +1137,7 @@ public class GUIView extends Application {
         pane.add(message, 0, 0);
         pane.add(cancel, 1, 0);
         // finalize the window with standard formatting
-        finalizeWindow(stage, root, pane, title, 100, 300);
+        finalizeWindow(stage, root, pane, title);
     }
 
     /******************************************************************
@@ -1908,28 +1908,25 @@ public class GUIView extends Application {
     }
 
     /**
-     * Takes in many parameters from the window and gives it standardized formatting,
-     * then finalizes and shows it
+     * Finalizes a dialog window with dynamic sizing based on content
      *
      * @param stage the stage of the window
-     * @param root the group of objects in the window
+     * @param root the root container of objects in the window
      * @param pane the pane of objects
      * @param title the title of the window
-     * @param height the height of the window
-     * @param width the width of the window
      */
-    private void finalizeWindow(Stage stage, Group root, GridPane pane, String title, int height, int width) {
+    private void finalizeWindow(Stage stage, StackPane root, GridPane pane, String title) {
         stage.initModality(Modality.APPLICATION_MODAL);
         pane.setHgap(5);
         pane.setVgap(10);
         pane.setPadding(new Insets(10, 10, 10, 10));
         stage.setTitle(title);
-        stage.setWidth(width);
-        stage.setHeight(height);
         stage.setResizable(false);
         root.getChildren().add(pane);
         Scene window = new Scene(root);
         stage.setScene(window);
+        // Automatically size the window to fit its content
+        window.getWindow().sizeToScene();
         stage.show();
     }
 
